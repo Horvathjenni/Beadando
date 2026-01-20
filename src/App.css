@@ -1,38 +1,64 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.app-container {
+   padding: 20px;
+    max-width: 900px; 
+    margin: auto; 
   }
+
+.search-bar { 
+  padding: 8px; width: 100%; 
+  margin-bottom: 20px; 
+}
+.book-list { 
+  display: flex; 
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.book-card { 
+  padding: 15px; 
+  border: 2px solid #ffffff;
+  border-radius: 8px; 
+  cursor: pointer; 
+  width: 200px; 
+  background-color: rgb(195, 236, 254);
+}
+.book-card:hover { 
+  transform: scale(1.03); 
+  transition: 0.2s; 
+  background-color:rgb(73, 203, 255);
+}
+.book-detail { 
+  padding: 20px; 
+  max-width: 500px; 
+  margin: auto; 
+  background-color: #f0f0f0; 
+  border-radius: 8px; 
 }
 
-.App-link {
-  color: #61dafb;
+
+.deleteButton{
+  cursor: pointer;
+  background-color: #f0f0f0;
+  border: 1px solid rgb(141, 141, 141);
+
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.deleteButton:hover{
+  transform: scale(1.05);
+  transition: 0.3s;
+  background-color: rgb(186, 0, 0);
+  color: #f0f0f0;
+  
+}
+
+.visszaButton{
+    cursor: pointer;
+  background-color: #f0f0f0;
+  border: 1px solid rgb(141, 141, 141);
+
+}
+.visszaButton:hover{
+  transform: scale(1.05);
+  transition: 0.2s;
+  background-color: #bbbaba;
 }
